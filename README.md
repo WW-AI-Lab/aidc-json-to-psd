@@ -538,6 +538,6 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 Made with ❤️ by WW-AI-Lab
 
-[报告问题](https://github.com/WW-AI-Lab/json-to-psd/issues) • [贡献代码](https://github.com/WW-AI-Lab/json-to-psd/pulls)
+[报告问题](https://github.com/WW-AI-Lab/aidc-json-to-psd/issues) • [贡献代码](https://github.com/WW-AI-Lab/aidc-json-to-psd/pulls)
 
 </div>
