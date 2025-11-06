@@ -1,0 +1,43 @@
+{
+      "layers": [
+        {
+          "type": "image",
+          "top": 521,
+          "left": 391,
+          "width": 782,
+          "height": 1042,
+          "src": "http://xxxx.cn/api/uploads/file/2025/11/05/b2bcc0d7f4fb1234a03fafb3a466611b_20251105192627_1762341987057634247762542.png",
+          "selectable": false,
+          "visible": true,
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        {
+          "type": "image",
+          "top": 557,
+          "left": 391,
+          "width": 728,
+          "height": 912,
+          "src": "http://xxxx.cn/api/uploads/file/2025/11/05/b2bcc0d7f4fb1234a03fafb3a466611b_20251105192627_1762341987358879944980316.png",
+          "selectable": true,
+          "visible": true,
+          "scaleX": 1,
+          "scaleY": 1
+        },
+        {
+          "type": "image",
+          "top": 60.5,
+          "left": 177.5,
+          "width": 277,
+          "height": 43,
+          "src": "http://xxxx.cn/api/uploads/file/2025/11/05/b2bcc0d7f4fb1234a03fafb3a466611b_20251105192627_1762341987079657142445732.png",
+          "selectable": true,
+          "visible": true,
+          "scaleX": 1,
+          "scaleY": 1
+        }
+      ],
+      "width": 782,
+      "height": 1042,
+      "backgroundColor": "transparent"
+    }

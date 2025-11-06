@@ -1,0 +1,46 @@
+{
+  "name": "aidc-json-to-psd",
+  "version": "1.0.0",
+  "description": "Convert AIDC (Alibaba International Design Center) layer data to Photoshop PSD files with MCP protocol support",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "aidc",
+    "alibaba",
+    "image-translation",
+    "mcp",
+    "psd",
+    "photoshop",
+    "json",
+    "converter",
+    "layer",
+    "design",
+    "i18n"
+  ],
+  "author": "Ace.Zhong",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WW-AI-Lab/json-to-psd.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WW-AI-Lab/json-to-psd/issues"
+  },
+  "homepage": "https://github.com/WW-AI-Lab/json-to-psd#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.21.0",
+    "ag-psd": "^15.1.0",
+    "axios": "^1.6.2",
+    "canvas": "^2.11.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "sharp": "^0.33.0",
+    "zod": "^3.25.76"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
